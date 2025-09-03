@@ -38,11 +38,12 @@ OpenAI TTS (Text-to-Speech)
 
 
 **UI Framework: Gradio**
+
 Audio Processing: pydub, AudioSegment
 Image Processing: PIL (Pillow)
 Environment Management: python-dotenv
 
-📋 Prerequisites
+**📋 Prerequisites**
 
 Python 3.8 or higher
 OpenAI API key with access to:
@@ -67,11 +68,11 @@ Install FFmpeg (for audio support)
 bash# macOS
 brew install ffmpeg
 
-# Ubuntu/Debian
+##### Ubuntu/Debian
 sudo apt-get install ffmpeg
 
-# Windows
-# Download from https://ffmpeg.org/download.html
+##### Windows
+Download from https://ffmpeg.org/download.html
 
 Set up environment variables
 Create a .env file in the project root:
@@ -82,6 +83,7 @@ bashpython airline_assistant.py
 
 
 **💡 Usage Examples**
+
 Flight Search & Booking
 User: "Search flights from London to Paris on 2024-12-15"
 Assistant: [Searches flights + generates Paris travel image + audio response]
@@ -94,7 +96,8 @@ Assistant: [Provides Tokyo info + generates AI travel image + audio response]
 Travel Planning
 User: "What are the available dates to Berlin in December 2024?"
 Assistant: [Shows available travel dates + pricing information]
-🏗️ Architecture
+
+**🏗️ Architecture**
 Core Components
 Tool System
 
@@ -105,19 +108,19 @@ Price Calculator: Dynamic pricing across destinations
 Image Generator: AI-powered destination imagery
 Audio Engine: Text-to-speech conversion
 
-AI Integration
+**AI Integration**
 
 OpenAI Function Calling: Seamless tool integration
 Context Management: Conversation history and user preferences
 Error Handling: Robust error recovery and user feedback
 
-User Interface
+**User Interface**
 
 Responsive Design: Modern Gradio-based interface
 Multi-modal Output: Text, images, and audio responses
 Interactive Controls: Submit buttons, clear functions, example prompts
 
-📁 Project Structure
+**📁 Project Structure**
 flightai-assistant/
 │
 ├── airline_assistant.py      # Main application file
@@ -146,7 +149,7 @@ Supported Features
 ✅ Audio responses
 ✅ Chat history persistence
 
-🚧 Development
+**🚧 Development**
 Adding New Destinations
 
 Update ticket_prices dictionary
@@ -160,7 +163,7 @@ Creating the function implementation
 Adding tool definition to tools array
 Updating handle_tool_call() function
 
-🤝 Contributing
+**🤝 Contributing**
 
 Fork the repository
 Create a feature branch (git checkout -b feature/amazing-feature)
@@ -168,7 +171,7 @@ Commit your changes (git commit -m 'Add amazing feature')
 Push to the branch (git push origin feature/amazing-feature)
 Open a Pull Request
 
-📝 License
+**📝 License**
 This project is licensed under the MIT License - see the LICENSE file for details.
 🙏 Acknowledgments
 
@@ -176,8 +179,8 @@ OpenAI for providing the AI models and APIs
 Gradio for the intuitive web interface framework
 pydub community for audio processing capabilities
 
-📞 Support
-For support, email your-email@example.com or create an issue on GitHub.
+**📞 Support**
+For support, email afolinks@outlook.com or create an issue on GitHub.
 🔮 Roadmap
 
  Integration with real airline APIs
@@ -189,5 +192,5 @@ For support, email your-email@example.com or create an issue on GitHub.
  Hotel and car rental integration
 
 
-⭐ Star this repository if you found it helpful!
+**⭐ Star this repository if you found it helpful!**
 Built with ❤️ using OpenAI GPT-4, DALL-E 3, and modern Python technologies.
